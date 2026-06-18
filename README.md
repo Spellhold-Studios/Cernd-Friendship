@@ -11,7 +11,6 @@ Baldur's Gate Trilogy and EET<h3>
 
 
 **Authors:** Kaeloree & Lava Del'Vortel  
-**Mod Website:** <a href="http://www.spellholdstudios.net/ie/npciep">Spellhold Studios</a>  
 **Mod Forum:** <a href="http://www.shsforums.net/forum/647-cernd-friendship/">Cernd Friendship</a><br /><br />
 
 
@@ -30,7 +29,7 @@ One of the things many find sorely lacking in the Bioware NPCs are the more comp
 This mod adds a series of dialogues with Cernd.
 
 
-Visit the <a href="http://www.spellholdstudios.net/ie/npciep">website</a> or <a href="http://www.shsforums.net/forum/647-cernd-friendship/">forum</a> for all the latest updates.
+Visit the <a href="http://www.shsforums.net/forum/647-cernd-friendship/">forum</a> for all the latest updates.
 
 
 <hr>
