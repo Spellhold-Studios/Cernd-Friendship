@@ -151,6 +151,12 @@ A: Sure, we'd be happy to. If you are interested in translating, just send us a 
 
 ## <a name="versions" id="versions"></a>Versions History
 
+##### Version 1.5 (December 20, 2026)
+
+- Restored Cernd's response in the baby conversation when the protagonist tells him he need not explain himself.
+- Corrected five English dialogue typos.
+- Added Simplified Chinese translation by Merzbau.
+
 ##### Version 1.4 (April 5, 2023)
 
 - Added Russian translation by shaker653 from arcanecoast.ru.
