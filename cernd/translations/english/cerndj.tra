@@ -61,7 +61,7 @@
 @60   = ~And what is it that you think you sense?~
 @61   = ~You have no reason to concern yourself with my affairs. Mind your own business.~
 @62   = ~Does it trouble you? You wouldn't travel with me at all if you thought me dangerous. What does this matter?~
-@63   = ~All of natures' creatures live in some measure of harmony with her. You are not in opposition, as such, but you are discordant.~
+@63   = ~All of nature's creatures live in some measure of harmony with her. You are not in opposition, as such, but you are discordant.~
 @64   = ~You do not have quite as much in common with her as her other creations. You look like a duck and quack like a duck, but <PRO_BROTHERSISTER>, you ain't a duck.~
 @65   = ~Charming. Are you accusing me of something, because if you are, speak it plain.~
 @66   = ~And if I am... different, what would your reaction be? What does your duty tell you?~
@@ -212,7 +212,7 @@
 @211  = ~I see. I would prefer to think that it was more than a prisoner to your will, <CHARNAME>, or a mere source of entertainment.~
 @212  = ~I have many times seen men and women treat animals as nothing more than property... like furniture or toys that serve no purpose beyond what the master might command. But there is more to nature than this. Even the smallest aspect of it must be respected as the tides or thunders would be.~
 @213  = ~This is different, Cernd. This creature is a magical being. I respect it and I want to think of it as of my friend. Certainly not a toy.~
-@214  = ~Think whatever you want, Cernd. I called it with my powers. Shaped it, in a way. That makes this situation different that the one you speak of.~
+@214  = ~Think whatever you want, Cernd. I called it with my powers. Shaped it, in a way. That makes this situation different than the one you speak of.~
 @215  = ~I understand and I am happy you care about life, Cernd. You don't have to worry, since I respect this little thing. I would never objectify it.~
 @216  = ~Can you stop lecturing me, Cernd? This matter should not concern you.~
 @217  = ~I see. Respect life, <CHARNAME>, in all its shapes. This creature may be different than the animals that hide in the woods, but it too takes part in that larger circle that we call life.~
@@ -317,7 +317,7 @@
 @316  = ~Would that I could do more.~
 @317  = ~The constant stress to your body will not be helping your condition, <CHARNAME>. You would do well to try to rest when you can.~
 @318  = ~At least your mind is still quick. When a person's humour leaves <PRO_HIMHER>, that is when we must truly begin to worry.~
-@319  = ~You have done much for me, <CHARNAMEE>. It is the least I can do for you.~
+@319  = ~You have done much for me, <CHARNAME>. It is the least I can do for you.~
 @320  = ~Perhaps it will be ineffectual, but take this before you rest tonight. It is a small thing, but given we do not have the time for proper rest... I am sure a deep sleep will at the very least not cause you harm.~
 @321  = ~But we have a ways to go until then. The longer we stand here, the longer your soul is yet lost to you.~
 @322  = ~The whole of nature rejoices at the reunification of Imoen and her soul. I am glad to see it.~
@@ -332,7 +332,7 @@
 @331  = ~Nature herself smiles upon you, Imoen. It is said that--~
 @332  = ~Ah, you are far too good at that. Please give me back my herb pouch, child. While I am glad you are back to normal, perhaps a little restraint might be hoped for.~
 @333  = ~Heh, just proving a point. And I'm not a child, don't call me that. It's not nice, you know.~
-@334  = ~True enough. Nobody who has been through your ordeal can truly be called a child. Very well, Imoen, I shall refrain, but know that I look upon it as a term endearment rather than belittlement.~
+@334  = ~True enough. Nobody who has been through your ordeal can truly be called a child. Very well, Imoen, I shall refrain, but know that I look upon it as a term of endearment rather than belittlement.~
 @335  = ~Aww, you have a soft spot after all!~
 @336  = ~I am no hardy ash, little one.~
 @337  = ~Meanie.~
