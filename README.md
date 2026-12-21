@@ -1,4 +1,4 @@
-![Latest Release](https://img.shields.io/github/v/release/SpellholdStudios/CerndFriendship?include_prereleases&color=darkred)<a name="top" id="top"> </a>
+![Latest Release](https://img.shields.io/github/v/release/Spellhold-Studios/Cernd-Friendship?include_prereleases&color=darkred)<a name="top" id="top"> </a>
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20macos%20%7C%20linux&color=informational)
 ![Language](https://img.shields.io/static/v1?label=language&message=English&color=limegreen)
 
@@ -154,7 +154,8 @@ A: Sure, we'd be happy to. If you are interested in translating, just send us a 
 ##### Version 1.5 (December 20, 2026)
 
 - Restored Cernd's response in the baby conversation when the protagonist tells him he need not explain himself.
-- Corrected five English dialogue typos.
+- Fixed a shared timer that could interfere with the timing of Cernd's Rhynn Lanthorn conversation.
+- Corrected eleven English dialogue errors, including a broken protagonist name token.
 - Added Simplified Chinese translation by Merzbau.
 
 ##### Version 1.4 (April 5, 2023)
