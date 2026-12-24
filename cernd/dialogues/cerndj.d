@@ -986,7 +986,7 @@ END
 IF WEIGHT #-1 ~Global("I#CerndBabyCheck","GLOBAL",3)~ THEN BEGIN c13
 SAY @361 /* Your eyes glitter with unspoken questions, my friend, but I beg you wait and hear me out before you pass judgement. I have stood by you, and I deserve that much. */
 ++ @362 /* Very well. Go ahead. */ DO ~SetGlobal("I#CerndBabyCheck","GLOBAL",4)~ + c13.1
-++ @363 /* You don't have to explain yourself to me, Cernd. */ DO ~SetGlobal("I#CerndBabyCheck","GLOBAL",4)~ + c13.5
+++ @363 /* You don't have to explain yourself to me, Cernd. */ DO ~SetGlobal("I#CerndBabyCheck","GLOBAL",4)~ + c13.4
 ++ @364 /* Then you had better make it quick. */ DO ~SetGlobal("I#CerndBabyCheck","GLOBAL",4)~ + c13.1
 ++ @365 /* Nothing you can say will change how digusting your decision is. */ DO ~SetGlobal("I#CerndBabyCheck","GLOBAL",4)~ + c13.2
 ++ @366 /* Get out. Go. I don't want to hear it, or see you again. */ DO ~SetGlobal("I#CerndBabyCheck","GLOBAL",4)~ + c13.3

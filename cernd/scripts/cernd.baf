@@ -448,7 +448,7 @@ IF
   PartyHasItem("C6LANTHO")
  THEN
  RESPONSE #100
-  RealSetGlobalTimer("I#CerndPostStealTime","GLOBAL",120)
+  RealSetGlobalTimer("I#CerndLanthornTime","GLOBAL",120)
   SetGlobal("I#CerndLanthornTalk","GLOBAL",1)
 END
 
@@ -460,7 +460,7 @@ IF
   CombatCounter(0)
   !See([ENEMY])
   Global("I#CerndLanthornTalk","GLOBAL",1)
-  RealGlobalTimerExpired("I#CerndPostStealTime","GLOBAL")
+  RealGlobalTimerExpired("I#CerndLanthornTime","GLOBAL")
  THEN
  RESPONSE #100
   SetGlobal("I#CerndLanthornTalk","GLOBAL",2)
